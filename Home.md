@@ -5,9 +5,9 @@ Here, I share technical articles, tutorials, and insights on IT infrastructure, 
 Feel free to explore and learn!
 
 ## Categories
+- [Electrical Engineering](Home/Electrical-Engineering)
 - [Networking](Home/Networking)
 - [IT Infrastructure](Home/IT-Infrastructure)
-- [Electrical Engineering](Home/Electrical-Engineering)
 - [Personal Projects](Home/Personal-Projects)
 
 ## Recent Articles
