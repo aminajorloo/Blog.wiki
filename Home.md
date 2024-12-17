@@ -2,7 +2,7 @@
 
 I am an Electrical Engineer with an interest in IT and Network Engineering, certified by Cisco (CCNA). With 7+ years of experience in the support, design, and implementation of IT infrastructures and LAN networks for various companies, I have developed my skill set spanning both IT and electrical engineering. My work includes providing services in diverse environments, including financial institutions and software companies, which has given me significant experience with servers, routers, switches, UPS systems, and emergency power supplies for small local data centers.
 
-I have also worked extensively on the deployment, configuration, and administration of HPE servers, managing VMware ESXi, domain controllers, Active Directory, DNS servers, DHCP servers, and backup solutions.
+I have also worked on the deployment, configuration, and administration of HPE servers, managing VMware ESXi, domain controllers, Active Directory, DNS servers, DHCP servers, and backup solutions.
 
 My expertise extends to designing and implementing electrical plans for server rooms, covering load calculations, UPS systems, backup generators, cabling, earthing, ATS, and protection systems. These efforts ensure reliable infrastructure to support IT operations.
 
