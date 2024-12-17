@@ -20,7 +20,6 @@ Previously, I founded Fanasa, a startup focused on creating AI tools to analyze 
 
 You can connect with me at aminajorloo@gmail.com, view my certifications on Credly, or explore my projects on GitHub.
 
--------------------------------
 
 Here, I share technical articles, tutorials, and insights on IT infrastructure, networking, and electrical engineering. You'll also find personal projects and tips for troubleshooting and problem-solving in these fields. 
 
