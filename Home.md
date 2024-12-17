@@ -6,6 +6,8 @@ I have also worked on the deployment, configuration, and administration of HPE s
 
 My expertise extends to designing and implementing electrical plans for server rooms, covering load calculations, UPS systems, backup generators, cabling, earthing, ATS, and protection systems. These efforts ensure reliable infrastructure to support IT operations.
 
+![](https://www.canva.com/design/DAGZjadr_R8/46J3wt946GpksmPnscfdYQ/watch?utm_content=DAGZjadr_R8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h92d48d41b6)
+
 Skills and Experiences:
 * Electrical: load calculation, UPS, backup generators, cabling, earthing, protection, ETAP, AutoCAD.
 * Routing and Switching: OSPF, EIGRP, HSRP, STP 802.1w, VRF, SNMP, IPv6, QoS
