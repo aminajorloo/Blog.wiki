@@ -36,7 +36,3 @@ Feel free to explore and learn!
 - [How to Set Up a Basic Network](Articles/Set-Up-Basic-Network)
 - [Troubleshooting Electrical Issues](Articles/Troubleshooting-Electrical)
 - [All Articles](Article)
-
-## About Me
-- [find me in Linkedin](https://www.linkedin.com/in/amin-ajorloo/)
-- [find me in Credly](https://www.credly.com/users/mohammadamin-ajorloo)
